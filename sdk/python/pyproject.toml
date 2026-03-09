@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cogniscope-sdk"
+version = "0.1.0"
+description = "Telemetry SDK for Cogniscope agent observability platform"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "requests>=2.32,<3.0"
+]
+authors = [
+  { name = "Cogniscope" }
+]
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cogniscope_sdk*"]
